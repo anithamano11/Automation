@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.5 on win32)" generated="2025-06-23T19:29:15.354024" rpa="false" schemaversion="5">
+<suite id="s1" name="Selenium Automation Login" source="C:\Users\ANITHA\PyCharmMiscProject\API AUTOMATION\selenium_automation_login.robot">
+<test id="s1-t1" name="Validate UnSuccesful Login" line="8">
+<kw name="open the browser with the Mortgage payment url">
+<kw name="Create Webdriver">
+<msg time="2025-06-23T19:29:15.390441" level="FAIL">No keyword with name 'Create Webdriver' found.</msg>
+<arg>Chrome</arg>
+<status status="FAIL" start="2025-06-23T19:29:15.390406" elapsed="0.000083">No keyword with name 'Create Webdriver' found.</status>
+</kw>
+<kw name="Go To">
+<arg>https://rahulshettyacademy.com/loginpagePractise/</arg>
+<status status="NOT RUN" start="2025-06-23T19:29:15.390608" elapsed="0.000017"/>
+</kw>
+<status status="FAIL" start="2025-06-23T19:29:15.389442" elapsed="0.001286">No keyword with name 'Create Webdriver' found.</status>
+</kw>
+<kw name="Fill the login Form">
+<status status="NOT RUN" start="2025-06-23T19:29:15.391094" elapsed="0.000021"/>
+</kw>
+<kw name="wait until it checks and display error message">
+<status status="NOT RUN" start="2025-06-23T19:29:15.391399" elapsed="0.000021"/>
+</kw>
+<kw name="verify error message is correct">
+<status status="NOT RUN" start="2025-06-23T19:29:15.391692" elapsed="0.000021"/>
+</kw>
+<status status="FAIL" start="2025-06-23T19:29:15.388008" elapsed="0.003996">No keyword with name 'Create Webdriver' found.</status>
+</test>
+<doc>To validate the Login form</doc>
+<status status="FAIL" start="2025-06-23T19:29:15.355425" elapsed="0.038256"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Selenium Automation Login" id="s1" pass="0" fail="1" skip="0">Selenium Automation Login</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-06-23T19:29:15.386913" level="ERROR">Error in file 'C:\Users\ANITHA\PyCharmMiscProject\API AUTOMATION\selenium_automation_login.robot' on line 3: Importing library 'SeleniumLibrary' failed: ModuleNotFoundError: No module named 'SeleniumLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\ANITHA\AppData\Local\Programs\Python\Python313\Scripts\robot.exe
+  C:\Users\ANITHA\AppData\Local\Programs\Python\Python313\python313.zip
+  C:\Users\ANITHA\AppData\Local\Programs\Python\Python313\DLLs
+  C:\Users\ANITHA\AppData\Local\Programs\Python\Python313\Lib
+  C:\Users\ANITHA\AppData\Local\Programs\Python\Python313
+  C:\Users\ANITHA\AppData\Local\Programs\Python\Python313\Lib\site-packages</msg>
+</errors>
+</robot>

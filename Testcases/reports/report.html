@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title id="head-title">report.html</title>
+      <link href="assets\style.css" rel="stylesheet" type="text/css"/>
+  </head>
+  <body>
+    <h1 id="title">report.html</h1>
+    <p>Report generated on 29-Jun-2025 at 19:39:47 by <a href="https://pypi.python.org/pypi/pytest-html">pytest-html</a>
+        v4.1.1</p>
+    <div id="environment-header">
+      <h2>Environment</h2>
+    </div>
+    <table id="environment"></table>
+    <!-- TEMPLATES -->
+      <template id="template_environment_row">
+      <tr>
+        <td></td>
+        <td></td>
+      </tr>
+    </template>
+    <template id="template_results-table__body--empty">
+      <tbody class="results-table-row">
+        <tr id="not-found-message">
+          <td colspan="4">No results found. Check the filters.</th>
+        </tr>
+    </template>
+    <template id="template_results-table__tbody">
+      <tbody class="results-table-row">
+        <tr class="collapsible">
+        </tr>
+        <tr class="extras-row">
+          <td class="extra" colspan="4">
+            <div class="extraHTML"></div>
+            <div class="media">
+              <div class="media-container">
+                  <div class="media-container__nav--left"><</div>
+                  <div class="media-container__viewport">
+                    <img src="" />
+                    <video controls>
+                      <source src="" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="media-container__nav--right">></div>
+                </div>
+                <div class="media__name"></div>
+                <div class="media__counter"></div>
+            </div>
+            <div class="logwrapper">
+              <div class="logexpander"></div>
+              <div class="log"></div>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </template>
+    <!-- END TEMPLATES -->
+    <div class="summary">
+      <div class="summary__data">
+        <h2>Summary</h2>
+        <div class="additional-summary prefix">
+        </div>
+        <p class="run-count">4 tests took 00:00:09.</p>
+        <p class="filter">(Un)check the boxes to filter the results.</p>
+        <div class="summary__reload">
+          <div class="summary__reload__button hidden" onclick="location.reload()">
+            <div>There are still tests running. <br />Reload this page to get the latest results!</div>
+          </div>
+        </div>
+        <div class="summary__spacer"></div>
+        <div class="controls">
+          <div class="filters">
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="failed" disabled/>
+            <span class="failed">0 Failed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="passed" />
+            <span class="passed">4 Passed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="skipped" disabled/>
+            <span class="skipped">0 Skipped,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xfailed" disabled/>
+            <span class="xfailed">0 Expected failures,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xpassed" disabled/>
+            <span class="xpassed">0 Unexpected passes,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="error" disabled/>
+            <span class="error">0 Errors,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="rerun" disabled/>
+            <span class="rerun">0 Reruns</span>
+          </div>
+          <div class="collapse">
+            <button id="show_all_details">Show all details</button>&nbsp;/&nbsp;<button id="hide_all_details">Hide all details</button>
+          </div>
+        </div>
+      </div>
+      <div class="additional-summary summary">
+      </div>
+      <div class="additional-summary postfix">
+      </div>
+    </div>
+    <table id="results-table">
+      <thead id="results-table-head">
+        <tr>
+          <th class="sortable" data-column-type="result">Result</th>
+          <th class="sortable" data-column-type="testId">Test</th>
+          <th class="sortable" data-column-type="duration">Duration</th>
+          <th>Links</th>
+        </tr>
+      </thead>
+    </table>
+  </body>
+  <footer>
+    <div id="data-container" data-jsonblob="{&#34;environment&#34;: {&#34;Python&#34;: &#34;3.13.5&#34;, &#34;Platform&#34;: &#34;Windows-11-10.0.26100-SP0&#34;, &#34;Packages&#34;: {&#34;pytest&#34;: &#34;8.4.1&#34;, &#34;pluggy&#34;: &#34;1.6.0&#34;}, &#34;Plugins&#34;: {&#34;html&#34;: &#34;4.1.1&#34;, &#34;metadata&#34;: &#34;3.1.1&#34;}}, &#34;tests&#34;: {&#34;test_get_all_booking.py::test_booking&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test_get_all_booking.py::test_booking&#34;, &#34;duration&#34;: &#34;931 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test_get_all_booking.py::test_booking&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;931 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stdout call -----------------------------\n200\n{&amp;#x27;firstname&amp;#x27;: &amp;#x27;Sally&amp;#x27;, &amp;#x27;lastname&amp;#x27;: &amp;#x27;Wilson&amp;#x27;, &amp;#x27;totalprice&amp;#x27;: 832, &amp;#x27;depositpaid&amp;#x27;: True, &amp;#x27;bookingdates&amp;#x27;: {&amp;#x27;checkin&amp;#x27;: &amp;#x27;2017-09-27&amp;#x27;, &amp;#x27;checkout&amp;#x27;: &amp;#x27;2024-04-15&amp;#x27;}, &amp;#x27;additionalneeds&amp;#x27;: &amp;#x27;Breakfast&amp;#x27;}\n&amp;lt;class &amp;#x27;dict&amp;#x27;&amp;gt;\n{&amp;#x27;Content-Length&amp;#x27;: &amp;#x27;171&amp;#x27;, &amp;#x27;Content-Type&amp;#x27;: &amp;#x27;application/json; charset=utf-8&amp;#x27;, &amp;#x27;Date&amp;#x27;: &amp;#x27;Sun, 29 Jun 2025 14:10:48 GMT&amp;#x27;, &amp;#x27;Etag&amp;#x27;: &amp;#x27;W/&amp;quot;ab-9EWQZRjwgVDixcdn0uqh7C4SQ34&amp;quot;&amp;#x27;, &amp;#x27;Nel&amp;#x27;: &amp;#x27;{&amp;quot;report_to&amp;quot;:&amp;quot;heroku-nel&amp;quot;,&amp;quot;response_headers&amp;quot;:[&amp;quot;Via&amp;quot;],&amp;quot;max_age&amp;quot;:3600,&amp;quot;success_fraction&amp;quot;:0.01,&amp;quot;failure_fraction&amp;quot;:0.1}&amp;#x27;, &amp;#x27;Report-To&amp;#x27;: &amp;#x27;{&amp;quot;group&amp;quot;:&amp;quot;heroku-nel&amp;quot;,&amp;quot;endpoints&amp;quot;:[{&amp;quot;url&amp;quot;:&amp;quot;https://nel.heroku.com/reports?s=YW7vfVOpAhwPRMVWhCCkuvP38BIvp24SVAgwdSHSx8A%3D\\\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\\\u0026ts=1751206248&amp;quot;}],&amp;quot;max_age&amp;quot;:3600}&amp;#x27;, &amp;#x27;Reporting-Endpoints&amp;#x27;: &amp;#x27;heroku-nel=&amp;quot;https://nel.heroku.com/reports?s=YW7vfVOpAhwPRMVWhCCkuvP38BIvp24SVAgwdSHSx8A%3D&amp;amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;amp;ts=1751206248&amp;quot;&amp;#x27;, &amp;#x27;Server&amp;#x27;: &amp;#x27;Heroku&amp;#x27;, &amp;#x27;Via&amp;#x27;: &amp;#x27;1.1 heroku-router&amp;#x27;, &amp;#x27;X-Powered-By&amp;#x27;: &amp;#x27;Express&amp;#x27;}\n&#34;}], &#34;test_get_request.py::test_get_request&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test_get_request.py::test_get_request&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test_get_request.py::test_get_request&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stdout call -----------------------------\n[{&amp;#x27;bookingid&amp;#x27;: 354}, {&amp;#x27;bookingid&amp;#x27;: 304}, {&amp;#x27;bookingid&amp;#x27;: 153}, {&amp;#x27;bookingid&amp;#x27;: 350}, {&amp;#x27;bookingid&amp;#x27;: 185}, {&amp;#x27;bookingid&amp;#x27;: 377}, {&amp;#x27;bookingid&amp;#x27;: 88}, {&amp;#x27;bookingid&amp;#x27;: 313}, {&amp;#x27;bookingid&amp;#x27;: 116}, {&amp;#x27;bookingid&amp;#x27;: 203}, {&amp;#x27;bookingid&amp;#x27;: 230}, {&amp;#x27;bookingid&amp;#x27;: 151}, {&amp;#x27;bookingid&amp;#x27;: 139}, {&amp;#x27;bookingid&amp;#x27;: 186}, {&amp;#x27;bookingid&amp;#x27;: 365}, {&amp;#x27;bookingid&amp;#x27;: 77}, {&amp;#x27;bookingid&amp;#x27;: 101}, {&amp;#x27;bookingid&amp;#x27;: 81}, {&amp;#x27;bookingid&amp;#x27;: 265}, {&amp;#x27;bookingid&amp;#x27;: 70}, {&amp;#x27;bookingid&amp;#x27;: 71}, {&amp;#x27;bookingid&amp;#x27;: 285}, {&amp;#x27;bookingid&amp;#x27;: 62}, {&amp;#x27;bookingid&amp;#x27;: 206}, {&amp;#x27;bookingid&amp;#x27;: 27}, {&amp;#x27;bookingid&amp;#x27;: 91}, {&amp;#x27;bookingid&amp;#x27;: 24}, {&amp;#x27;bookingid&amp;#x27;: 246}, {&amp;#x27;bookingid&amp;#x27;: 9}, {&amp;#x27;bookingid&amp;#x27;: 68}, {&amp;#x27;bookingid&amp;#x27;: 133}, {&amp;#x27;bookingid&amp;#x27;: 308}, {&amp;#x27;bookingid&amp;#x27;: 229}, {&amp;#x27;bookingid&amp;#x27;: 258}, {&amp;#x27;bookingid&amp;#x27;: 236}, {&amp;#x27;bookingid&amp;#x27;: 189}, {&amp;#x27;bookingid&amp;#x27;: 335}, {&amp;#x27;bookingid&amp;#x27;: 63}, {&amp;#x27;bookingid&amp;#x27;: 244}, {&amp;#x27;bookingid&amp;#x27;: 14}, {&amp;#x27;bookingid&amp;#x27;: 44}, {&amp;#x27;bookingid&amp;#x27;: 18}, {&amp;#x27;bookingid&amp;#x27;: 266}, {&amp;#x27;bookingid&amp;#x27;: 192}, {&amp;#x27;bookingid&amp;#x27;: 287}, {&amp;#x27;bookingid&amp;#x27;: 344}, {&amp;#x27;bookingid&amp;#x27;: 92}, {&amp;#x27;bookingid&amp;#x27;: 176}, {&amp;#x27;bookingid&amp;#x27;: 293}, {&amp;#x27;bookingid&amp;#x27;: 288}, {&amp;#x27;bookingid&amp;#x27;: 204}, {&amp;#x27;bookingid&amp;#x27;: 211}, {&amp;#x27;bookingid&amp;#x27;: 161}, {&amp;#x27;bookingid&amp;#x27;: 146}, {&amp;#x27;bookingid&amp;#x27;: 340}, {&amp;#x27;bookingid&amp;#x27;: 233}, {&amp;#x27;bookingid&amp;#x27;: 270}, {&amp;#x27;bookingid&amp;#x27;: 94}, {&amp;#x27;bookingid&amp;#x27;: 66}, {&amp;#x27;bookingid&amp;#x27;: 219}, {&amp;#x27;bookingid&amp;#x27;: 143}, {&amp;#x27;bookingid&amp;#x27;: 198}, {&amp;#x27;bookingid&amp;#x27;: 102}, {&amp;#x27;bookingid&amp;#x27;: 228}, {&amp;#x27;bookingid&amp;#x27;: 296}, {&amp;#x27;bookingid&amp;#x27;: 193}, {&amp;#x27;bookingid&amp;#x27;: 119}, {&amp;#x27;bookingid&amp;#x27;: 321}, {&amp;#x27;bookingid&amp;#x27;: 257}, {&amp;#x27;bookingid&amp;#x27;: 167}, {&amp;#x27;bookingid&amp;#x27;: 326}, {&amp;#x27;bookingid&amp;#x27;: 210}, {&amp;#x27;bookingid&amp;#x27;: 359}, {&amp;#x27;bookingid&amp;#x27;: 5}, {&amp;#x27;bookingid&amp;#x27;: 105}, {&amp;#x27;bookingid&amp;#x27;: 67}, {&amp;#x27;bookingid&amp;#x27;: 250}, {&amp;#x27;bookingid&amp;#x27;: 75}, {&amp;#x27;bookingid&amp;#x27;: 126}, {&amp;#x27;bookingid&amp;#x27;: 155}, {&amp;#x27;bookingid&amp;#x27;: 158}, {&amp;#x27;bookingid&amp;#x27;: 23}, {&amp;#x27;bookingid&amp;#x27;: 281}, {&amp;#x27;bookingid&amp;#x27;: 56}, {&amp;#x27;bookingid&amp;#x27;: 274}, {&amp;#x27;bookingid&amp;#x27;: 95}, {&amp;#x27;bookingid&amp;#x27;: 370}, {&amp;#x27;bookingid&amp;#x27;: 179}, {&amp;#x27;bookingid&amp;#x27;: 275}, {&amp;#x27;bookingid&amp;#x27;: 242}, {&amp;#x27;bookingid&amp;#x27;: 360}, {&amp;#x27;bookingid&amp;#x27;: 325}, {&amp;#x27;bookingid&amp;#x27;: 117}, {&amp;#x27;bookingid&amp;#x27;: 20}, {&amp;#x27;bookingid&amp;#x27;: 173}, {&amp;#x27;bookingid&amp;#x27;: 61}, {&amp;#x27;bookingid&amp;#x27;: 36}, {&amp;#x27;bookingid&amp;#x27;: 318}, {&amp;#x27;bookingid&amp;#x27;: 345}, {&amp;#x27;bookingid&amp;#x27;: 272}, {&amp;#x27;bookingid&amp;#x27;: 292}, {&amp;#x27;bookingid&amp;#x27;: 53}, {&amp;#x27;bookingid&amp;#x27;: 249}, {&amp;#x27;bookingid&amp;#x27;: 312}, {&amp;#x27;bookingid&amp;#x27;: 329}, {&amp;#x27;bookingid&amp;#x27;: 218}, {&amp;#x27;bookingid&amp;#x27;: 171}, {&amp;#x27;bookingid&amp;#x27;: 86}, {&amp;#x27;bookingid&amp;#x27;: 78}, {&amp;#x27;bookingid&amp;#x27;: 106}, {&amp;#x27;bookingid&amp;#x27;: 280}, {&amp;#x27;bookingid&amp;#x27;: 174}, {&amp;#x27;bookingid&amp;#x27;: 135}, {&amp;#x27;bookingid&amp;#x27;: 362}, {&amp;#x27;bookingid&amp;#x27;: 16}, {&amp;#x27;bookingid&amp;#x27;: 98}, {&amp;#x27;bookingid&amp;#x27;: 314}, {&amp;#x27;bookingid&amp;#x27;: 134}, {&amp;#x27;bookingid&amp;#x27;: 283}, {&amp;#x27;bookingid&amp;#x27;: 327}, {&amp;#x27;bookingid&amp;#x27;: 216}, {&amp;#x27;bookingid&amp;#x27;: 25}, {&amp;#x27;bookingid&amp;#x27;: 374}, {&amp;#x27;bookingid&amp;#x27;: 177}, {&amp;#x27;bookingid&amp;#x27;: 83}, {&amp;#x27;bookingid&amp;#x27;: 145}, {&amp;#x27;bookingid&amp;#x27;: 30}, {&amp;#x27;bookingid&amp;#x27;: 328}, {&amp;#x27;bookingid&amp;#x27;: 355}, {&amp;#x27;bookingid&amp;#x27;: 132}, {&amp;#x27;bookingid&amp;#x27;: 122}, {&amp;#x27;bookingid&amp;#x27;: 184}, {&amp;#x27;bookingid&amp;#x27;: 256}, {&amp;#x27;bookingid&amp;#x27;: 320}, {&amp;#x27;bookingid&amp;#x27;: 42}, {&amp;#x27;bookingid&amp;#x27;: 213}, {&amp;#x27;bookingid&amp;#x27;: 127}, {&amp;#x27;bookingid&amp;#x27;: 33}, {&amp;#x27;bookingid&amp;#x27;: 156}, {&amp;#x27;bookingid&amp;#x27;: 300}, {&amp;#x27;bookingid&amp;#x27;: 84}, {&amp;#x27;bookingid&amp;#x27;: 168}, {&amp;#x27;bookingid&amp;#x27;: 152}, {&amp;#x27;bookingid&amp;#x27;: 322}, {&amp;#x27;bookingid&amp;#x27;: 137}, {&amp;#x27;bookingid&amp;#x27;: 238}, {&amp;#x27;bookingid&amp;#x27;: 11}, {&amp;#x27;bookingid&amp;#x27;: 97}, {&amp;#x27;bookingid&amp;#x27;: 108}, {&amp;#x27;bookingid&amp;#x27;: 358}, {&amp;#x27;bookingid&amp;#x27;: 165}, {&amp;#x27;bookingid&amp;#x27;: 343}, {&amp;#x27;bookingid&amp;#x27;: 74}, {&amp;#x27;bookingid&amp;#x27;: 376}, {&amp;#x27;bookingid&amp;#x27;: 144}, {&amp;#x27;bookingid&amp;#x27;: 245}, {&amp;#x27;bookingid&amp;#x27;: 19}, {&amp;#x27;bookingid&amp;#x27;: 306}, {&amp;#x27;bookingid&amp;#x27;: 243}, {&amp;#x27;bookingid&amp;#x27;: 34}, {&amp;#x27;bookingid&amp;#x27;: 367}, {&amp;#x27;bookingid&amp;#x27;: 52}, {&amp;#x27;bookingid&amp;#x27;: 4}, {&amp;#x27;bookingid&amp;#x27;: 196}, {&amp;#x27;bookingid&amp;#x27;: 46}, {&amp;#x27;bookingid&amp;#x27;: 375}, {&amp;#x27;bookingid&amp;#x27;: 2}, {&amp;#x27;bookingid&amp;#x27;: 3}, {&amp;#x27;bookingid&amp;#x27;: 35}, {&amp;#x27;bookingid&amp;#x27;: 342}, {&amp;#x27;bookingid&amp;#x27;: 282}, {&amp;#x27;bookingid&amp;#x27;: 307}, {&amp;#x27;bookingid&amp;#x27;: 13}, {&amp;#x27;bookingid&amp;#x27;: 295}, {&amp;#x27;bookingid&amp;#x27;: 252}, {&amp;#x27;bookingid&amp;#x27;: 59}, {&amp;#x27;bookingid&amp;#x27;: 39}, {&amp;#x27;bookingid&amp;#x27;: 205}, {&amp;#x27;bookingid&amp;#x27;: 114}, {&amp;#x27;bookingid&amp;#x27;: 93}, {&amp;#x27;bookingid&amp;#x27;: 15}, {&amp;#x27;bookingid&amp;#x27;: 222}, {&amp;#x27;bookingid&amp;#x27;: 113}, {&amp;#x27;bookingid&amp;#x27;: 7}, {&amp;#x27;bookingid&amp;#x27;: 111}, {&amp;#x27;bookingid&amp;#x27;: 45}, {&amp;#x27;bookingid&amp;#x27;: 200}, {&amp;#x27;bookingid&amp;#x27;: 125}, {&amp;#x27;bookingid&amp;#x27;: 363}, {&amp;#x27;bookingid&amp;#x27;: 309}, {&amp;#x27;bookingid&amp;#x27;: 140}, {&amp;#x27;bookingid&amp;#x27;: 311}, {&amp;#x27;bookingid&amp;#x27;: 131}, {&amp;#x27;bookingid&amp;#x27;: 349}, {&amp;#x27;bookingid&amp;#x27;: 38}, {&amp;#x27;bookingid&amp;#x27;: 297}, {&amp;#x27;bookingid&amp;#x27;: 10}, {&amp;#x27;bookingid&amp;#x27;: 301}, {&amp;#x27;bookingid&amp;#x27;: 130}, {&amp;#x27;bookingid&amp;#x27;: 21}, {&amp;#x27;bookingid&amp;#x27;: 319}, {&amp;#x27;bookingid&amp;#x27;: 255}, {&amp;#x27;bookingid&amp;#x27;: 269}, {&amp;#x27;bookingid&amp;#x27;: 303}, {&amp;#x27;bookingid&amp;#x27;: 361}, {&amp;#x27;bookingid&amp;#x27;: 109}, {&amp;#x27;bookingid&amp;#x27;: 60}, {&amp;#x27;bookingid&amp;#x27;: 121}, {&amp;#x27;bookingid&amp;#x27;: 82}, {&amp;#x27;bookingid&amp;#x27;: 183}, {&amp;#x27;bookingid&amp;#x27;: 276}, {&amp;#x27;bookingid&amp;#x27;: 40}, {&amp;#x27;bookingid&amp;#x27;: 162}, {&amp;#x27;bookingid&amp;#x27;: 357}, {&amp;#x27;bookingid&amp;#x27;: 346}, {&amp;#x27;bookingid&amp;#x27;: 338}, {&amp;#x27;bookingid&amp;#x27;: 123}, {&amp;#x27;bookingid&amp;#x27;: 73}, {&amp;#x27;bookingid&amp;#x27;: 302}, {&amp;#x27;bookingid&amp;#x27;: 195}, {&amp;#x27;bookingid&amp;#x27;: 142}, {&amp;#x27;bookingid&amp;#x27;: 100}, {&amp;#x27;bookingid&amp;#x27;: 31}, {&amp;#x27;bookingid&amp;#x27;: 372}, {&amp;#x27;bookingid&amp;#x27;: 164}, {&amp;#x27;bookingid&amp;#x27;: 237}, {&amp;#x27;bookingid&amp;#x27;: 220}, {&amp;#x27;bookingid&amp;#x27;: 273}, {&amp;#x27;bookingid&amp;#x27;: 239}, {&amp;#x27;bookingid&amp;#x27;: 72}, {&amp;#x27;bookingid&amp;#x27;: 259}, {&amp;#x27;bookingid&amp;#x27;: 157}, {&amp;#x27;bookingid&amp;#x27;: 172}, {&amp;#x27;bookingid&amp;#x27;: 17}, {&amp;#x27;bookingid&amp;#x27;: 79}, {&amp;#x27;bookingid&amp;#x27;: 118}, {&amp;#x27;bookingid&amp;#x27;: 159}, {&amp;#x27;bookingid&amp;#x27;: 378}, {&amp;#x27;bookingid&amp;#x27;: 47}, {&amp;#x27;bookingid&amp;#x27;: 65}, {&amp;#x27;bookingid&amp;#x27;: 197}, {&amp;#x27;bookingid&amp;#x27;: 170}, {&amp;#x27;bookingid&amp;#x27;: 110}, {&amp;#x27;bookingid&amp;#x27;: 115}, {&amp;#x27;bookingid&amp;#x27;: 48}, {&amp;#x27;bookingid&amp;#x27;: 57}, {&amp;#x27;bookingid&amp;#x27;: 58}, {&amp;#x27;bookingid&amp;#x27;: 221}, {&amp;#x27;bookingid&amp;#x27;: 180}, {&amp;#x27;bookingid&amp;#x27;: 54}, {&amp;#x27;bookingid&amp;#x27;: 227}, {&amp;#x27;bookingid&amp;#x27;: 190}, {&amp;#x27;bookingid&amp;#x27;: 260}, {&amp;#x27;bookingid&amp;#x27;: 64}, {&amp;#x27;bookingid&amp;#x27;: 43}, {&amp;#x27;bookingid&amp;#x27;: 1}, {&amp;#x27;bookingid&amp;#x27;: 290}, {&amp;#x27;bookingid&amp;#x27;: 336}, {&amp;#x27;bookingid&amp;#x27;: 8}, {&amp;#x27;bookingid&amp;#x27;: 90}, {&amp;#x27;bookingid&amp;#x27;: 277}, {&amp;#x27;bookingid&amp;#x27;: 147}, {&amp;#x27;bookingid&amp;#x27;: 279}, {&amp;#x27;bookingid&amp;#x27;: 69}, {&amp;#x27;bookingid&amp;#x27;: 175}, {&amp;#x27;bookingid&amp;#x27;: 99}, {&amp;#x27;bookingid&amp;#x27;: 209}, {&amp;#x27;bookingid&amp;#x27;: 226}, {&amp;#x27;bookingid&amp;#x27;: 234}, {&amp;#x27;bookingid&amp;#x27;: 291}, {&amp;#x27;bookingid&amp;#x27;: 41}, {&amp;#x27;bookingid&amp;#x27;: 214}, {&amp;#x27;bookingid&amp;#x27;: 138}, {&amp;#x27;bookingid&amp;#x27;: 353}, {&amp;#x27;bookingid&amp;#x27;: 337}, {&amp;#x27;bookingid&amp;#x27;: 32}, {&amp;#x27;bookingid&amp;#x27;: 55}, {&amp;#x27;bookingid&amp;#x27;: 253}, {&amp;#x27;bookingid&amp;#x27;: 231}, {&amp;#x27;bookingid&amp;#x27;: 148}, {&amp;#x27;bookingid&amp;#x27;: 51}, {&amp;#x27;bookingid&amp;#x27;: 223}, {&amp;#x27;bookingid&amp;#x27;: 129}, {&amp;#x27;bookingid&amp;#x27;: 351}, {&amp;#x27;bookingid&amp;#x27;: 248}, {&amp;#x27;bookingid&amp;#x27;: 80}, {&amp;#x27;bookingid&amp;#x27;: 331}, {&amp;#x27;bookingid&amp;#x27;: 37}, {&amp;#x27;bookingid&amp;#x27;: 141}, {&amp;#x27;bookingid&amp;#x27;: 29}, {&amp;#x27;bookingid&amp;#x27;: 107}, {&amp;#x27;bookingid&amp;#x27;: 267}, {&amp;#x27;bookingid&amp;#x27;: 124}, {&amp;#x27;bookingid&amp;#x27;: 12}, {&amp;#x27;bookingid&amp;#x27;: 254}, {&amp;#x27;bookingid&amp;#x27;: 330}, {&amp;#x27;bookingid&amp;#x27;: 6}, {&amp;#x27;bookingid&amp;#x27;: 26}, {&amp;#x27;bookingid&amp;#x27;: 194}, {&amp;#x27;bookingid&amp;#x27;: 188}, {&amp;#x27;bookingid&amp;#x27;: 212}, {&amp;#x27;bookingid&amp;#x27;: 371}, {&amp;#x27;bookingid&amp;#x27;: 334}, {&amp;#x27;bookingid&amp;#x27;: 103}, {&amp;#x27;bookingid&amp;#x27;: 76}]\n{&amp;#x27;Content-Length&amp;#x27;: &amp;#x27;5391&amp;#x27;, &amp;#x27;Content-Type&amp;#x27;: &amp;#x27;application/json; charset=utf-8&amp;#x27;, &amp;#x27;Date&amp;#x27;: &amp;#x27;Sun, 29 Jun 2025 14:10:49 GMT&amp;#x27;, &amp;#x27;Etag&amp;#x27;: &amp;#x27;W/&amp;quot;150f-Ni81vkHNcGXtTD+azTjk/aZgoOg&amp;quot;&amp;#x27;, &amp;#x27;Nel&amp;#x27;: &amp;#x27;{&amp;quot;report_to&amp;quot;:&amp;quot;heroku-nel&amp;quot;,&amp;quot;response_headers&amp;quot;:[&amp;quot;Via&amp;quot;],&amp;quot;max_age&amp;quot;:3600,&amp;quot;success_fraction&amp;quot;:0.01,&amp;quot;failure_fraction&amp;quot;:0.1}&amp;#x27;, &amp;#x27;Report-To&amp;#x27;: &amp;#x27;{&amp;quot;group&amp;quot;:&amp;quot;heroku-nel&amp;quot;,&amp;quot;endpoints&amp;quot;:[{&amp;quot;url&amp;quot;:&amp;quot;https://nel.heroku.com/reports?s=BLKIvQTArTNRvGZVo2eBftZOlt4tQh5qYcWOZkkp%2FVQ%3D\\\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\\\u0026ts=1751206249&amp;quot;}],&amp;quot;max_age&amp;quot;:3600}&amp;#x27;, &amp;#x27;Reporting-Endpoints&amp;#x27;: &amp;#x27;heroku-nel=&amp;quot;https://nel.heroku.com/reports?s=BLKIvQTArTNRvGZVo2eBftZOlt4tQh5qYcWOZkkp%2FVQ%3D&amp;amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;amp;ts=1751206249&amp;quot;&amp;#x27;, &amp;#x27;Server&amp;#x27;: &amp;#x27;Heroku&amp;#x27;, &amp;#x27;Via&amp;#x27;: &amp;#x27;1.1 heroku-router&amp;#x27;, &amp;#x27;X-Powered-By&amp;#x27;: &amp;#x27;Express&amp;#x27;}\n&amp;lt;bound method Response.json of &amp;lt;Response [200]&amp;gt;&amp;gt;\n{&amp;quot;firstname&amp;quot;:&amp;quot;Jane&amp;quot;,&amp;quot;lastname&amp;quot;:&amp;quot;Doe&amp;quot;,&amp;quot;totalprice&amp;quot;:111,&amp;quot;depositpaid&amp;quot;:true,&amp;quot;bookingdates&amp;quot;:{&amp;quot;checkin&amp;quot;:&amp;quot;2018-01-01&amp;quot;,&amp;quot;checkout&amp;quot;:&amp;quot;2019-01-01&amp;quot;},&amp;quot;additionalneeds&amp;quot;:&amp;quot;Extra pillows please&amp;quot;}\n&amp;lt;class &amp;#x27;str&amp;#x27;&amp;gt;\n&#34;}], &#34;test_post_bookdetails.py::test_post_booking&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test_post_bookdetails.py::test_post_booking&#34;, &#34;duration&#34;: &#34;00:00:03&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test_post_bookdetails.py::test_post_booking&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:03&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stdout call -----------------------------\n[]\n&amp;lt;Response [200]&amp;gt;\nBooking ID: 395\nToken: bd1690b8ceb5e6e\nCreated\nDelete status code: 201\nBooking deleted successfully!\n&#34;}], &#34;test_putbooking.py::test_putbooking&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test_putbooking.py::test_putbooking&#34;, &#34;duration&#34;: &#34;00:00:03&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test_putbooking.py::test_putbooking&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:03&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stdout call -----------------------------\n{&amp;#x27;token&amp;#x27;: &amp;#x27;283b47d92e8e65d&amp;#x27;}\n[{&amp;#x27;bookingid&amp;#x27;: 354}, {&amp;#x27;bookingid&amp;#x27;: 304}, {&amp;#x27;bookingid&amp;#x27;: 153}, {&amp;#x27;bookingid&amp;#x27;: 350}, {&amp;#x27;bookingid&amp;#x27;: 185}, {&amp;#x27;bookingid&amp;#x27;: 377}, {&amp;#x27;bookingid&amp;#x27;: 88}, {&amp;#x27;bookingid&amp;#x27;: 313}, {&amp;#x27;bookingid&amp;#x27;: 116}, {&amp;#x27;bookingid&amp;#x27;: 203}, {&amp;#x27;bookingid&amp;#x27;: 230}, {&amp;#x27;bookingid&amp;#x27;: 151}, {&amp;#x27;bookingid&amp;#x27;: 139}, {&amp;#x27;bookingid&amp;#x27;: 186}, {&amp;#x27;bookingid&amp;#x27;: 365}, {&amp;#x27;bookingid&amp;#x27;: 77}, {&amp;#x27;bookingid&amp;#x27;: 101}, {&amp;#x27;bookingid&amp;#x27;: 81}, {&amp;#x27;bookingid&amp;#x27;: 265}, {&amp;#x27;bookingid&amp;#x27;: 70}, {&amp;#x27;bookingid&amp;#x27;: 71}, {&amp;#x27;bookingid&amp;#x27;: 285}, {&amp;#x27;bookingid&amp;#x27;: 62}, {&amp;#x27;bookingid&amp;#x27;: 206}, {&amp;#x27;bookingid&amp;#x27;: 27}, {&amp;#x27;bookingid&amp;#x27;: 91}, {&amp;#x27;bookingid&amp;#x27;: 24}, {&amp;#x27;bookingid&amp;#x27;: 246}, {&amp;#x27;bookingid&amp;#x27;: 9}, {&amp;#x27;bookingid&amp;#x27;: 68}, {&amp;#x27;bookingid&amp;#x27;: 430}, {&amp;#x27;bookingid&amp;#x27;: 133}, {&amp;#x27;bookingid&amp;#x27;: 308}, {&amp;#x27;bookingid&amp;#x27;: 229}, {&amp;#x27;bookingid&amp;#x27;: 258}, {&amp;#x27;bookingid&amp;#x27;: 236}, {&amp;#x27;bookingid&amp;#x27;: 189}, {&amp;#x27;bookingid&amp;#x27;: 335}, {&amp;#x27;bookingid&amp;#x27;: 63}, {&amp;#x27;bookingid&amp;#x27;: 244}, {&amp;#x27;bookingid&amp;#x27;: 14}, {&amp;#x27;bookingid&amp;#x27;: 426}, {&amp;#x27;bookingid&amp;#x27;: 44}, {&amp;#x27;bookingid&amp;#x27;: 18}, {&amp;#x27;bookingid&amp;#x27;: 266}, {&amp;#x27;bookingid&amp;#x27;: 192}, {&amp;#x27;bookingid&amp;#x27;: 287}, {&amp;#x27;bookingid&amp;#x27;: 344}, {&amp;#x27;bookingid&amp;#x27;: 92}, {&amp;#x27;bookingid&amp;#x27;: 176}, {&amp;#x27;bookingid&amp;#x27;: 293}, {&amp;#x27;bookingid&amp;#x27;: 288}, {&amp;#x27;bookingid&amp;#x27;: 204}, {&amp;#x27;bookingid&amp;#x27;: 211}, {&amp;#x27;bookingid&amp;#x27;: 161}, {&amp;#x27;bookingid&amp;#x27;: 146}, {&amp;#x27;bookingid&amp;#x27;: 432}, {&amp;#x27;bookingid&amp;#x27;: 340}, {&amp;#x27;bookingid&amp;#x27;: 233}, {&amp;#x27;bookingid&amp;#x27;: 270}, {&amp;#x27;bookingid&amp;#x27;: 391}, {&amp;#x27;bookingid&amp;#x27;: 94}, {&amp;#x27;bookingid&amp;#x27;: 66}, {&amp;#x27;bookingid&amp;#x27;: 219}, {&amp;#x27;bookingid&amp;#x27;: 408}, {&amp;#x27;bookingid&amp;#x27;: 143}, {&amp;#x27;bookingid&amp;#x27;: 198}, {&amp;#x27;bookingid&amp;#x27;: 102}, {&amp;#x27;bookingid&amp;#x27;: 228}, {&amp;#x27;bookingid&amp;#x27;: 296}, {&amp;#x27;bookingid&amp;#x27;: 193}, {&amp;#x27;bookingid&amp;#x27;: 119}, {&amp;#x27;bookingid&amp;#x27;: 321}, {&amp;#x27;bookingid&amp;#x27;: 257}, {&amp;#x27;bookingid&amp;#x27;: 167}, {&amp;#x27;bookingid&amp;#x27;: 326}, {&amp;#x27;bookingid&amp;#x27;: 210}, {&amp;#x27;bookingid&amp;#x27;: 429}, {&amp;#x27;bookingid&amp;#x27;: 359}, {&amp;#x27;bookingid&amp;#x27;: 5}, {&amp;#x27;bookingid&amp;#x27;: 105}, {&amp;#x27;bookingid&amp;#x27;: 67}, {&amp;#x27;bookingid&amp;#x27;: 250}, {&amp;#x27;bookingid&amp;#x27;: 75}, {&amp;#x27;bookingid&amp;#x27;: 417}, {&amp;#x27;bookingid&amp;#x27;: 379}, {&amp;#x27;bookingid&amp;#x27;: 126}, {&amp;#x27;bookingid&amp;#x27;: 155}, {&amp;#x27;bookingid&amp;#x27;: 158}, {&amp;#x27;bookingid&amp;#x27;: 23}, {&amp;#x27;bookingid&amp;#x27;: 281}, {&amp;#x27;bookingid&amp;#x27;: 56}, {&amp;#x27;bookingid&amp;#x27;: 274}, {&amp;#x27;bookingid&amp;#x27;: 95}, {&amp;#x27;bookingid&amp;#x27;: 370}, {&amp;#x27;bookingid&amp;#x27;: 179}, {&amp;#x27;bookingid&amp;#x27;: 275}, {&amp;#x27;bookingid&amp;#x27;: 242}, {&amp;#x27;bookingid&amp;#x27;: 360}, {&amp;#x27;bookingid&amp;#x27;: 325}, {&amp;#x27;bookingid&amp;#x27;: 117}, {&amp;#x27;bookingid&amp;#x27;: 20}, {&amp;#x27;bookingid&amp;#x27;: 173}, {&amp;#x27;bookingid&amp;#x27;: 61}, {&amp;#x27;bookingid&amp;#x27;: 36}, {&amp;#x27;bookingid&amp;#x27;: 318}, {&amp;#x27;bookingid&amp;#x27;: 345}, {&amp;#x27;bookingid&amp;#x27;: 272}, {&amp;#x27;bookingid&amp;#x27;: 292}, {&amp;#x27;bookingid&amp;#x27;: 53}, {&amp;#x27;bookingid&amp;#x27;: 249}, {&amp;#x27;bookingid&amp;#x27;: 312}, {&amp;#x27;bookingid&amp;#x27;: 421}, {&amp;#x27;bookingid&amp;#x27;: 329}, {&amp;#x27;bookingid&amp;#x27;: 218}, {&amp;#x27;bookingid&amp;#x27;: 171}, {&amp;#x27;bookingid&amp;#x27;: 419}, {&amp;#x27;bookingid&amp;#x27;: 86}, {&amp;#x27;bookingid&amp;#x27;: 78}, {&amp;#x27;bookingid&amp;#x27;: 106}, {&amp;#x27;bookingid&amp;#x27;: 280}, {&amp;#x27;bookingid&amp;#x27;: 174}, {&amp;#x27;bookingid&amp;#x27;: 135}, {&amp;#x27;bookingid&amp;#x27;: 362}, {&amp;#x27;bookingid&amp;#x27;: 16}, {&amp;#x27;bookingid&amp;#x27;: 411}, {&amp;#x27;bookingid&amp;#x27;: 393}, {&amp;#x27;bookingid&amp;#x27;: 401}, {&amp;#x27;bookingid&amp;#x27;: 98}, {&amp;#x27;bookingid&amp;#x27;: 386}, {&amp;#x27;bookingid&amp;#x27;: 314}, {&amp;#x27;bookingid&amp;#x27;: 134}, {&amp;#x27;bookingid&amp;#x27;: 283}, {&amp;#x27;bookingid&amp;#x27;: 327}, {&amp;#x27;bookingid&amp;#x27;: 216}, {&amp;#x27;bookingid&amp;#x27;: 25}, {&amp;#x27;bookingid&amp;#x27;: 374}, {&amp;#x27;bookingid&amp;#x27;: 177}, {&amp;#x27;bookingid&amp;#x27;: 387}, {&amp;#x27;bookingid&amp;#x27;: 83}, {&amp;#x27;bookingid&amp;#x27;: 397}, {&amp;#x27;bookingid&amp;#x27;: 145}, {&amp;#x27;bookingid&amp;#x27;: 30}, {&amp;#x27;bookingid&amp;#x27;: 328}, {&amp;#x27;bookingid&amp;#x27;: 355}, {&amp;#x27;bookingid&amp;#x27;: 132}, {&amp;#x27;bookingid&amp;#x27;: 381}, {&amp;#x27;bookingid&amp;#x27;: 122}, {&amp;#x27;bookingid&amp;#x27;: 184}, {&amp;#x27;bookingid&amp;#x27;: 256}, {&amp;#x27;bookingid&amp;#x27;: 320}, {&amp;#x27;bookingid&amp;#x27;: 42}, {&amp;#x27;bookingid&amp;#x27;: 213}, {&amp;#x27;bookingid&amp;#x27;: 127}, {&amp;#x27;bookingid&amp;#x27;: 33}, {&amp;#x27;bookingid&amp;#x27;: 156}, {&amp;#x27;bookingid&amp;#x27;: 300}, {&amp;#x27;bookingid&amp;#x27;: 84}, {&amp;#x27;bookingid&amp;#x27;: 168}, {&amp;#x27;bookingid&amp;#x27;: 152}, {&amp;#x27;bookingid&amp;#x27;: 435}, {&amp;#x27;bookingid&amp;#x27;: 322}, {&amp;#x27;bookingid&amp;#x27;: 413}, {&amp;#x27;bookingid&amp;#x27;: 399}, {&amp;#x27;bookingid&amp;#x27;: 137}, {&amp;#x27;bookingid&amp;#x27;: 238}, {&amp;#x27;bookingid&amp;#x27;: 11}, {&amp;#x27;bookingid&amp;#x27;: 97}, {&amp;#x27;bookingid&amp;#x27;: 108}, {&amp;#x27;bookingid&amp;#x27;: 358}, {&amp;#x27;bookingid&amp;#x27;: 165}, {&amp;#x27;bookingid&amp;#x27;: 343}, {&amp;#x27;bookingid&amp;#x27;: 74}, {&amp;#x27;bookingid&amp;#x27;: 402}, {&amp;#x27;bookingid&amp;#x27;: 376}, {&amp;#x27;bookingid&amp;#x27;: 144}, {&amp;#x27;bookingid&amp;#x27;: 245}, {&amp;#x27;bookingid&amp;#x27;: 400}, {&amp;#x27;bookingid&amp;#x27;: 424}, {&amp;#x27;bookingid&amp;#x27;: 19}, {&amp;#x27;bookingid&amp;#x27;: 306}, {&amp;#x27;bookingid&amp;#x27;: 243}, {&amp;#x27;bookingid&amp;#x27;: 34}, {&amp;#x27;bookingid&amp;#x27;: 367}, {&amp;#x27;bookingid&amp;#x27;: 52}, {&amp;#x27;bookingid&amp;#x27;: 4}, {&amp;#x27;bookingid&amp;#x27;: 196}, {&amp;#x27;bookingid&amp;#x27;: 46}, {&amp;#x27;bookingid&amp;#x27;: 375}, {&amp;#x27;bookingid&amp;#x27;: 2}, {&amp;#x27;bookingid&amp;#x27;: 3}, {&amp;#x27;bookingid&amp;#x27;: 35}, {&amp;#x27;bookingid&amp;#x27;: 342}, {&amp;#x27;bookingid&amp;#x27;: 282}, {&amp;#x27;bookingid&amp;#x27;: 307}, {&amp;#x27;bookingid&amp;#x27;: 13}, {&amp;#x27;bookingid&amp;#x27;: 406}, {&amp;#x27;bookingid&amp;#x27;: 295}, {&amp;#x27;bookingid&amp;#x27;: 252}, {&amp;#x27;bookingid&amp;#x27;: 59}, {&amp;#x27;bookingid&amp;#x27;: 39}, {&amp;#x27;bookingid&amp;#x27;: 205}, {&amp;#x27;bookingid&amp;#x27;: 114}, {&amp;#x27;bookingid&amp;#x27;: 93}, {&amp;#x27;bookingid&amp;#x27;: 15}, {&amp;#x27;bookingid&amp;#x27;: 222}, {&amp;#x27;bookingid&amp;#x27;: 113}, {&amp;#x27;bookingid&amp;#x27;: 428}, {&amp;#x27;bookingid&amp;#x27;: 7}, {&amp;#x27;bookingid&amp;#x27;: 111}, {&amp;#x27;bookingid&amp;#x27;: 385}, {&amp;#x27;bookingid&amp;#x27;: 45}, {&amp;#x27;bookingid&amp;#x27;: 200}, {&amp;#x27;bookingid&amp;#x27;: 125}, {&amp;#x27;bookingid&amp;#x27;: 423}, {&amp;#x27;bookingid&amp;#x27;: 363}, {&amp;#x27;bookingid&amp;#x27;: 309}, {&amp;#x27;bookingid&amp;#x27;: 407}, {&amp;#x27;bookingid&amp;#x27;: 140}, {&amp;#x27;bookingid&amp;#x27;: 311}, {&amp;#x27;bookingid&amp;#x27;: 131}, {&amp;#x27;bookingid&amp;#x27;: 349}, {&amp;#x27;bookingid&amp;#x27;: 38}, {&amp;#x27;bookingid&amp;#x27;: 297}, {&amp;#x27;bookingid&amp;#x27;: 10}, {&amp;#x27;bookingid&amp;#x27;: 301}, {&amp;#x27;bookingid&amp;#x27;: 130}, {&amp;#x27;bookingid&amp;#x27;: 21}, {&amp;#x27;bookingid&amp;#x27;: 319}, {&amp;#x27;bookingid&amp;#x27;: 425}, {&amp;#x27;bookingid&amp;#x27;: 255}, {&amp;#x27;bookingid&amp;#x27;: 269}, {&amp;#x27;bookingid&amp;#x27;: 303}, {&amp;#x27;bookingid&amp;#x27;: 361}, {&amp;#x27;bookingid&amp;#x27;: 109}, {&amp;#x27;bookingid&amp;#x27;: 60}, {&amp;#x27;bookingid&amp;#x27;: 121}, {&amp;#x27;bookingid&amp;#x27;: 82}, {&amp;#x27;bookingid&amp;#x27;: 183}, {&amp;#x27;bookingid&amp;#x27;: 389}, {&amp;#x27;bookingid&amp;#x27;: 276}, {&amp;#x27;bookingid&amp;#x27;: 388}, {&amp;#x27;bookingid&amp;#x27;: 40}, {&amp;#x27;bookingid&amp;#x27;: 162}, {&amp;#x27;bookingid&amp;#x27;: 357}, {&amp;#x27;bookingid&amp;#x27;: 346}, {&amp;#x27;bookingid&amp;#x27;: 338}, {&amp;#x27;bookingid&amp;#x27;: 436}, {&amp;#x27;bookingid&amp;#x27;: 123}, {&amp;#x27;bookingid&amp;#x27;: 73}, {&amp;#x27;bookingid&amp;#x27;: 302}, {&amp;#x27;bookingid&amp;#x27;: 195}, {&amp;#x27;bookingid&amp;#x27;: 142}, {&amp;#x27;bookingid&amp;#x27;: 100}, {&amp;#x27;bookingid&amp;#x27;: 31}, {&amp;#x27;bookingid&amp;#x27;: 372}, {&amp;#x27;bookingid&amp;#x27;: 384}, {&amp;#x27;bookingid&amp;#x27;: 164}, {&amp;#x27;bookingid&amp;#x27;: 237}, {&amp;#x27;bookingid&amp;#x27;: 220}, {&amp;#x27;bookingid&amp;#x27;: 273}, {&amp;#x27;bookingid&amp;#x27;: 239}, {&amp;#x27;bookingid&amp;#x27;: 72}, {&amp;#x27;bookingid&amp;#x27;: 259}, {&amp;#x27;bookingid&amp;#x27;: 157}, {&amp;#x27;bookingid&amp;#x27;: 172}, {&amp;#x27;bookingid&amp;#x27;: 17}, {&amp;#x27;bookingid&amp;#x27;: 79}, {&amp;#x27;bookingid&amp;#x27;: 118}, {&amp;#x27;bookingid&amp;#x27;: 159}, {&amp;#x27;bookingid&amp;#x27;: 378}, {&amp;#x27;bookingid&amp;#x27;: 47}, {&amp;#x27;bookingid&amp;#x27;: 65}, {&amp;#x27;bookingid&amp;#x27;: 197}, {&amp;#x27;bookingid&amp;#x27;: 170}, {&amp;#x27;bookingid&amp;#x27;: 110}, {&amp;#x27;bookingid&amp;#x27;: 115}, {&amp;#x27;bookingid&amp;#x27;: 48}, {&amp;#x27;bookingid&amp;#x27;: 57}, {&amp;#x27;bookingid&amp;#x27;: 58}, {&amp;#x27;bookingid&amp;#x27;: 221}, {&amp;#x27;bookingid&amp;#x27;: 180}, {&amp;#x27;bookingid&amp;#x27;: 54}, {&amp;#x27;bookingid&amp;#x27;: 227}, {&amp;#x27;bookingid&amp;#x27;: 190}, {&amp;#x27;bookingid&amp;#x27;: 260}, {&amp;#x27;bookingid&amp;#x27;: 64}, {&amp;#x27;bookingid&amp;#x27;: 43}, {&amp;#x27;bookingid&amp;#x27;: 1}, {&amp;#x27;bookingid&amp;#x27;: 290}, {&amp;#x27;bookingid&amp;#x27;: 336}, {&amp;#x27;bookingid&amp;#x27;: 8}, {&amp;#x27;bookingid&amp;#x27;: 90}, {&amp;#x27;bookingid&amp;#x27;: 418}, {&amp;#x27;bookingid&amp;#x27;: 277}, {&amp;#x27;bookingid&amp;#x27;: 147}, {&amp;#x27;bookingid&amp;#x27;: 279}, {&amp;#x27;bookingid&amp;#x27;: 69}, {&amp;#x27;bookingid&amp;#x27;: 416}, {&amp;#x27;bookingid&amp;#x27;: 383}, {&amp;#x27;bookingid&amp;#x27;: 405}, {&amp;#x27;bookingid&amp;#x27;: 175}, {&amp;#x27;bookingid&amp;#x27;: 99}, {&amp;#x27;bookingid&amp;#x27;: 209}, {&amp;#x27;bookingid&amp;#x27;: 226}, {&amp;#x27;bookingid&amp;#x27;: 234}, {&amp;#x27;bookingid&amp;#x27;: 291}, {&amp;#x27;bookingid&amp;#x27;: 41}, {&amp;#x27;bookingid&amp;#x27;: 214}, {&amp;#x27;bookingid&amp;#x27;: 138}, {&amp;#x27;bookingid&amp;#x27;: 353}, {&amp;#x27;bookingid&amp;#x27;: 434}, {&amp;#x27;bookingid&amp;#x27;: 337}, {&amp;#x27;bookingid&amp;#x27;: 32}, {&amp;#x27;bookingid&amp;#x27;: 55}, {&amp;#x27;bookingid&amp;#x27;: 404}, {&amp;#x27;bookingid&amp;#x27;: 253}, {&amp;#x27;bookingid&amp;#x27;: 231}, {&amp;#x27;bookingid&amp;#x27;: 148}, {&amp;#x27;bookingid&amp;#x27;: 433}, {&amp;#x27;bookingid&amp;#x27;: 51}, {&amp;#x27;bookingid&amp;#x27;: 223}, {&amp;#x27;bookingid&amp;#x27;: 129}, {&amp;#x27;bookingid&amp;#x27;: 351}, {&amp;#x27;bookingid&amp;#x27;: 248}, {&amp;#x27;bookingid&amp;#x27;: 80}, {&amp;#x27;bookingid&amp;#x27;: 331}, {&amp;#x27;bookingid&amp;#x27;: 37}, {&amp;#x27;bookingid&amp;#x27;: 382}, {&amp;#x27;bookingid&amp;#x27;: 141}, {&amp;#x27;bookingid&amp;#x27;: 409}, {&amp;#x27;bookingid&amp;#x27;: 29}, {&amp;#x27;bookingid&amp;#x27;: 107}, {&amp;#x27;bookingid&amp;#x27;: 267}, {&amp;#x27;bookingid&amp;#x27;: 124}, {&amp;#x27;bookingid&amp;#x27;: 12}, {&amp;#x27;bookingid&amp;#x27;: 254}, {&amp;#x27;bookingid&amp;#x27;: 396}, {&amp;#x27;bookingid&amp;#x27;: 330}, {&amp;#x27;bookingid&amp;#x27;: 6}, {&amp;#x27;bookingid&amp;#x27;: 26}, {&amp;#x27;bookingid&amp;#x27;: 194}, {&amp;#x27;bookingid&amp;#x27;: 415}, {&amp;#x27;bookingid&amp;#x27;: 188}, {&amp;#x27;bookingid&amp;#x27;: 212}, {&amp;#x27;bookingid&amp;#x27;: 371}, {&amp;#x27;bookingid&amp;#x27;: 390}, {&amp;#x27;bookingid&amp;#x27;: 334}, {&amp;#x27;bookingid&amp;#x27;: 103}, {&amp;#x27;bookingid&amp;#x27;: 76}]\n{&amp;#x27;Content-Length&amp;#x27;: &amp;#x27;6201&amp;#x27;, &amp;#x27;Content-Type&amp;#x27;: &amp;#x27;application/json; charset=utf-8&amp;#x27;, &amp;#x27;Date&amp;#x27;: &amp;#x27;Sun, 29 Jun 2025 14:10:55 GMT&amp;#x27;, &amp;#x27;Etag&amp;#x27;: &amp;#x27;W/&amp;quot;1839-G06GnaRtFVPrdjpPvoANBW1KsvY&amp;quot;&amp;#x27;, &amp;#x27;Nel&amp;#x27;: &amp;#x27;{&amp;quot;report_to&amp;quot;:&amp;quot;heroku-nel&amp;quot;,&amp;quot;response_headers&amp;quot;:[&amp;quot;Via&amp;quot;],&amp;quot;max_age&amp;quot;:3600,&amp;quot;success_fraction&amp;quot;:0.01,&amp;quot;failure_fraction&amp;quot;:0.1}&amp;#x27;, &amp;#x27;Report-To&amp;#x27;: &amp;#x27;{&amp;quot;group&amp;quot;:&amp;quot;heroku-nel&amp;quot;,&amp;quot;endpoints&amp;quot;:[{&amp;quot;url&amp;quot;:&amp;quot;https://nel.heroku.com/reports?s=ip3juHPG2wlaEPpLpIW59%2B5M7528qC6ubCeq637JyoY%3D\\\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\\\u0026ts=1751206255&amp;quot;}],&amp;quot;max_age&amp;quot;:3600}&amp;#x27;, &amp;#x27;Reporting-Endpoints&amp;#x27;: &amp;#x27;heroku-nel=&amp;quot;https://nel.heroku.com/reports?s=ip3juHPG2wlaEPpLpIW59%2B5M7528qC6ubCeq637JyoY%3D&amp;amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;amp;ts=1751206255&amp;quot;&amp;#x27;, &amp;#x27;Server&amp;#x27;: &amp;#x27;Heroku&amp;#x27;, &amp;#x27;Via&amp;#x27;: &amp;#x27;1.1 heroku-router&amp;#x27;, &amp;#x27;X-Powered-By&amp;#x27;: &amp;#x27;Express&amp;#x27;}\nStatus code: 200\nResponse JSON: {&amp;#x27;firstname&amp;#x27;: &amp;#x27;James&amp;#x27;, &amp;#x27;lastname&amp;#x27;: &amp;#x27;Brown&amp;#x27;, &amp;#x27;totalprice&amp;#x27;: 111, &amp;#x27;depositpaid&amp;#x27;: True, &amp;#x27;bookingdates&amp;#x27;: {&amp;#x27;checkin&amp;#x27;: &amp;#x27;2018-01-01&amp;#x27;, &amp;#x27;checkout&amp;#x27;: &amp;#x27;2019-01-01&amp;#x27;}, &amp;#x27;additionalneeds&amp;#x27;: &amp;#x27;Breakfast&amp;#x27;}\n&#34;}]}, &#34;renderCollapsed&#34;: [&#34;passed&#34;], &#34;initialSort&#34;: &#34;result&#34;, &#34;title&#34;: &#34;report.html&#34;}"></div>
+    <script>
+      (function(){function r(e,n,t){function o(i,f){if(!n[i]){if(!e[i]){var c="function"==typeof require&&require;if(!f&&c)return c(i,!0);if(u)return u(i,!0);var a=new Error("Cannot find module '"+i+"'");throw a.code="MODULE_NOT_FOUND",a}var p=n[i]={exports:{}};e[i][0].call(p.exports,function(r){var n=e[i][1][r];return o(n||r)},p,p.exports,r,e,n,t)}return n[i].exports}for(var u="function"==typeof require&&require,i=0;i<t.length;i++)o(t[i]);return o}return r})()({1:[function(require,module,exports){
+const { getCollapsedCategory, setCollapsedIds } = require('./storage.js')
+
+class DataManager {
+    setManager(data) {
+        const collapsedCategories = [...getCollapsedCategory(data.renderCollapsed)]
+        const collapsedIds = []
+        const tests = Object.values(data.tests).flat().map((test, index) => {
+            const collapsed = collapsedCategories.includes(test.result.toLowerCase())
+            const id = `test_${index}`
+            if (collapsed) {
+                collapsedIds.push(id)
+            }
+            return {
+                ...test,
+                id,
+                collapsed,
+            }
+        })
+        const dataBlob = { ...data, tests }
+        this.data = { ...dataBlob }
+        this.renderData = { ...dataBlob }
+        setCollapsedIds(collapsedIds)
+    }
+
+    get allData() {
+        return { ...this.data }
+    }
+
+    resetRender() {
+        this.renderData = { ...this.data }
+    }
+
+    setRender(data) {
+        this.renderData.tests = [...data]
+    }
+
+    toggleCollapsedItem(id) {
+        this.renderData.tests = this.renderData.tests.map((test) =>
+            test.id === id ? { ...test, collapsed: !test.collapsed } : test,
+        )
+    }
+
+    set allCollapsed(collapsed) {
+        this.renderData = { ...this.renderData, tests: [...this.renderData.tests.map((test) => (
+            { ...test, collapsed }
+        ))] }
+    }
+
+    get testSubset() {
+        return [...this.renderData.tests]
+    }
+
+    get environment() {
+        return this.renderData.environment
+    }
+
+    get initialSort() {
+        return this.data.initialSort
+    }
+}
+
+module.exports = {
+    manager: new DataManager(),
+}
+
+},{"./storage.js":8}],2:[function(require,module,exports){
+const mediaViewer = require('./mediaviewer.js')
+const templateEnvRow = document.getElementById('template_environment_row')
+const templateResult = document.getElementById('template_results-table__tbody')
+
+function htmlToElements(html) {
+    const temp = document.createElement('template')
+    temp.innerHTML = html
+    return temp.content.childNodes
+}
+
+const find = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return elem.querySelector(selector)
+}
+
+const findAll = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return [...elem.querySelectorAll(selector)]
+}
+
+const dom = {
+    getStaticRow: (key, value) => {
+        const envRow = templateEnvRow.content.cloneNode(true)
+        const isObj = typeof value === 'object' && value !== null
+        const values = isObj ? Object.keys(value).map((k) => `${k}: ${value[k]}`) : null
+
+        const valuesElement = htmlToElements(
+            values ? `<ul>${values.map((val) => `<li>${val}</li>`).join('')}<ul>` : `<div>${value}</div>`)[0]
+        const td = findAll('td', envRow)
+        td[0].textContent = key
+        td[1].appendChild(valuesElement)
+
+        return envRow
+    },
+    getResultTBody: ({ testId, id, log, extras, resultsTableRow, tableHtml, result, collapsed }) => {
+        const resultBody = templateResult.content.cloneNode(true)
+        resultBody.querySelector('tbody').classList.add(result.toLowerCase())
+        resultBody.querySelector('tbody').id = testId
+        resultBody.querySelector('.collapsible').dataset.id = id
+
+        resultsTableRow.forEach((html) => {
+            const t = document.createElement('template')
+            t.innerHTML = html
+            resultBody.querySelector('.collapsible').appendChild(t.content)
+        })
+
+        if (log) {
+            // Wrap lines starting with "E" with span.error to color those lines red
+            const wrappedLog = log.replace(/^E.*$/gm, (match) => `<span class="error">${match}</span>`)
+            resultBody.querySelector('.log').innerHTML = wrappedLog
+        } else {
+            resultBody.querySelector('.log').remove()
+        }
+
+        if (collapsed) {
+            resultBody.querySelector('.collapsible > td')?.classList.add('collapsed')
+            resultBody.querySelector('.extras-row').classList.add('hidden')
+        } else {
+            resultBody.querySelector('.collapsible > td')?.classList.remove('collapsed')
+        }
+
+        const media = []
+        extras?.forEach(({ name, format_type, content }) => {
+            if (['image', 'video'].includes(format_type)) {
+                media.push({ path: content, name, format_type })
+            }
+
+            if (format_type === 'html') {
+                resultBody.querySelector('.extraHTML').insertAdjacentHTML('beforeend', `<div>${content}</div>`)
+            }
+        })
+        mediaViewer.setup(resultBody, media)
+
+        // Add custom html from the pytest_html_results_table_html hook
+        tableHtml?.forEach((item) => {
+            resultBody.querySelector('td[class="extra"]').insertAdjacentHTML('beforeend', item)
+        })
+
+        return resultBody
+    },
+}
+
+module.exports = {
+    dom,
+    htmlToElements,
+    find,
+    findAll,
+}
+
+},{"./mediaviewer.js":6}],3:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const storageModule = require('./storage.js')
+
+const getFilteredSubSet = (filter) =>
+    manager.allData.tests.filter(({ result }) => filter.includes(result.toLowerCase()))
+
+const doInitFilter = () => {
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+}
+
+const doFilter = (type, show) => {
+    if (show) {
+        storageModule.showCategory(type)
+    } else {
+        storageModule.hideCategory(type)
+    }
+
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+
+    const sortColumn = storageModule.getSort()
+    doSort(sortColumn, true)
+}
+
+module.exports = {
+    doFilter,
+    doInitFilter,
+}
+
+},{"./datamanager.js":1,"./sort.js":7,"./storage.js":8}],4:[function(require,module,exports){
+const { redraw, bindEvents, renderStatic } = require('./main.js')
+const { doInitFilter } = require('./filter.js')
+const { doInitSort } = require('./sort.js')
+const { manager } = require('./datamanager.js')
+const data = JSON.parse(document.getElementById('data-container').dataset.jsonblob)
+
+function init() {
+    manager.setManager(data)
+    doInitFilter()
+    doInitSort()
+    renderStatic()
+    redraw()
+    bindEvents()
+}
+
+init()
+
+},{"./datamanager.js":1,"./filter.js":3,"./main.js":5,"./sort.js":7}],5:[function(require,module,exports){
+const { dom, find, findAll } = require('./dom.js')
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const { doFilter } = require('./filter.js')
+const {
+    getVisible,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    getSortDirection,
+    possibleFilters,
+} = require('./storage.js')
+
+const removeChildren = (node) => {
+    while (node.firstChild) {
+        node.removeChild(node.firstChild)
+    }
+}
+
+const renderStatic = () => {
+    const renderEnvironmentTable = () => {
+        const environment = manager.environment
+        const rows = Object.keys(environment).map((key) => dom.getStaticRow(key, environment[key]))
+        const table = document.getElementById('environment')
+        removeChildren(table)
+        rows.forEach((row) => table.appendChild(row))
+    }
+    renderEnvironmentTable()
+}
+
+const addItemToggleListener = (elem) => {
+    elem.addEventListener('click', ({ target }) => {
+        const id = target.parentElement.dataset.id
+        manager.toggleCollapsedItem(id)
+
+        const collapsedIds = getCollapsedIds()
+        if (collapsedIds.includes(id)) {
+            const updated = collapsedIds.filter((item) => item !== id)
+            setCollapsedIds(updated)
+        } else {
+            collapsedIds.push(id)
+            setCollapsedIds(collapsedIds)
+        }
+        redraw()
+    })
+}
+
+const renderContent = (tests) => {
+    const sortAttr = getSort(manager.initialSort)
+    const sortAsc = JSON.parse(getSortDirection())
+    const rows = tests.map(dom.getResultTBody)
+    const table = document.getElementById('results-table')
+    const tableHeader = document.getElementById('results-table-head')
+
+    const newTable = document.createElement('table')
+    newTable.id = 'results-table'
+
+    // remove all sorting classes and set the relevant
+    findAll('.sortable', tableHeader).forEach((elem) => elem.classList.remove('asc', 'desc'))
+    tableHeader.querySelector(`.sortable[data-column-type="${sortAttr}"]`)?.classList.add(sortAsc ? 'desc' : 'asc')
+    newTable.appendChild(tableHeader)
+
+    if (!rows.length) {
+        const emptyTable = document.getElementById('template_results-table__body--empty').content.cloneNode(true)
+        newTable.appendChild(emptyTable)
+    } else {
+        rows.forEach((row) => {
+            if (!!row) {
+                findAll('.collapsible td:not(.col-links', row).forEach(addItemToggleListener)
+                find('.logexpander', row).addEventListener('click',
+                    (evt) => evt.target.parentNode.classList.toggle('expanded'),
+                )
+                newTable.appendChild(row)
+            }
+        })
+    }
+
+    table.replaceWith(newTable)
+}
+
+const renderDerived = () => {
+    const currentFilter = getVisible()
+    possibleFilters.forEach((result) => {
+        const input = document.querySelector(`input[data-test-result="${result}"]`)
+        input.checked = currentFilter.includes(result)
+    })
+}
+
+const bindEvents = () => {
+    const filterColumn = (evt) => {
+        const { target: element } = evt
+        const { testResult } = element.dataset
+
+        doFilter(testResult, element.checked)
+        const collapsedIds = getCollapsedIds()
+        const updated = manager.renderData.tests.map((test) => {
+            return {
+                ...test,
+                collapsed: collapsedIds.includes(test.id),
+            }
+        })
+        manager.setRender(updated)
+        redraw()
+    }
+
+    const header = document.getElementById('environment-header')
+    header.addEventListener('click', () => {
+        const table = document.getElementById('environment')
+        table.classList.toggle('hidden')
+        header.classList.toggle('collapsed')
+    })
+
+    findAll('input[name="filter_checkbox"]').forEach((elem) => {
+        elem.addEventListener('click', filterColumn)
+    })
+
+    findAll('.sortable').forEach((elem) => {
+        elem.addEventListener('click', (evt) => {
+            const { target: element } = evt
+            const { columnType } = element.dataset
+            doSort(columnType)
+            redraw()
+        })
+    })
+
+    document.getElementById('show_all_details').addEventListener('click', () => {
+        manager.allCollapsed = false
+        setCollapsedIds([])
+        redraw()
+    })
+    document.getElementById('hide_all_details').addEventListener('click', () => {
+        manager.allCollapsed = true
+        const allIds = manager.renderData.tests.map((test) => test.id)
+        setCollapsedIds(allIds)
+        redraw()
+    })
+}
+
+const redraw = () => {
+    const { testSubset } = manager
+
+    renderContent(testSubset)
+    renderDerived()
+}
+
+module.exports = {
+    redraw,
+    bindEvents,
+    renderStatic,
+}
+
+},{"./datamanager.js":1,"./dom.js":2,"./filter.js":3,"./sort.js":7,"./storage.js":8}],6:[function(require,module,exports){
+class MediaViewer {
+    constructor(assets) {
+        this.assets = assets
+        this.index = 0
+    }
+
+    nextActive() {
+        this.index = this.index === this.assets.length - 1 ? 0 : this.index + 1
+        return [this.activeFile, this.index]
+    }
+
+    prevActive() {
+        this.index = this.index === 0 ? this.assets.length - 1 : this.index -1
+        return [this.activeFile, this.index]
+    }
+
+    get currentIndex() {
+        return this.index
+    }
+
+    get activeFile() {
+        return this.assets[this.index]
+    }
+}
+
+
+const setup = (resultBody, assets) => {
+    if (!assets.length) {
+        resultBody.querySelector('.media').classList.add('hidden')
+        return
+    }
+
+    const mediaViewer = new MediaViewer(assets)
+    const container = resultBody.querySelector('.media-container')
+    const leftArrow = resultBody.querySelector('.media-container__nav--left')
+    const rightArrow = resultBody.querySelector('.media-container__nav--right')
+    const mediaName = resultBody.querySelector('.media__name')
+    const counter = resultBody.querySelector('.media__counter')
+    const imageEl = resultBody.querySelector('img')
+    const sourceEl = resultBody.querySelector('source')
+    const videoEl = resultBody.querySelector('video')
+
+    const setImg = (media, index) => {
+        if (media?.format_type === 'image') {
+            imageEl.src = media.path
+
+            imageEl.classList.remove('hidden')
+            videoEl.classList.add('hidden')
+        } else if (media?.format_type === 'video') {
+            sourceEl.src = media.path
+
+            videoEl.classList.remove('hidden')
+            imageEl.classList.add('hidden')
+        }
+
+        mediaName.innerText = media?.name
+        counter.innerText = `${index + 1} / ${assets.length}`
+    }
+    setImg(mediaViewer.activeFile, mediaViewer.currentIndex)
+
+    const moveLeft = () => {
+        const [media, index] = mediaViewer.prevActive()
+        setImg(media, index)
+    }
+    const doRight = () => {
+        const [media, index] = mediaViewer.nextActive()
+        setImg(media, index)
+    }
+    const openImg = () => {
+        window.open(mediaViewer.activeFile.path, '_blank')
+    }
+    if (assets.length === 1) {
+        container.classList.add('media-container--fullscreen')
+    } else {
+        leftArrow.addEventListener('click', moveLeft)
+        rightArrow.addEventListener('click', doRight)
+    }
+    imageEl.addEventListener('click', openImg)
+}
+
+module.exports = {
+    setup,
+}
+
+},{}],7:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const storageModule = require('./storage.js')
+
+const genericSort = (list, key, ascending, customOrder) => {
+    let sorted
+    if (customOrder) {
+        sorted = list.sort((a, b) => {
+            const aValue = a.result.toLowerCase()
+            const bValue = b.result.toLowerCase()
+
+            const aIndex = customOrder.findIndex((item) => item.toLowerCase() === aValue)
+            const bIndex = customOrder.findIndex((item) => item.toLowerCase() === bValue)
+
+            // Compare the indices to determine the sort order
+            return aIndex - bIndex
+        })
+    } else {
+        sorted = list.sort((a, b) => a[key] === b[key] ? 0 : a[key] > b[key] ? 1 : -1)
+    }
+
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const durationSort = (list, ascending) => {
+    const parseDuration = (duration) => {
+        if (duration.includes(':')) {
+            // If it's in the format "HH:mm:ss"
+            const [hours, minutes, seconds] = duration.split(':').map(Number)
+            return (hours * 3600 + minutes * 60 + seconds) * 1000
+        } else {
+            // If it's in the format "nnn ms"
+            return parseInt(duration)
+        }
+    }
+    const sorted = list.sort((a, b) => parseDuration(a['duration']) - parseDuration(b['duration']))
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const doInitSort = () => {
+    const type = storageModule.getSort(manager.initialSort)
+    const ascending = storageModule.getSortDirection()
+    const list = manager.testSubset
+    const initialOrder = ['Error', 'Failed', 'Rerun', 'XFailed', 'XPassed', 'Skipped', 'Passed']
+
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    if (type?.toLowerCase() === 'original') {
+        manager.setRender(list)
+    } else {
+        let sortedList
+        switch (type) {
+        case 'duration':
+            sortedList = durationSort(list, ascending)
+            break
+        case 'result':
+            sortedList = genericSort(list, type, ascending, initialOrder)
+            break
+        default:
+            sortedList = genericSort(list, type, ascending)
+            break
+        }
+        manager.setRender(sortedList)
+    }
+}
+
+const doSort = (type, skipDirection) => {
+    const newSortType = storageModule.getSort(manager.initialSort) !== type
+    const currentAsc = storageModule.getSortDirection()
+    let ascending
+    if (skipDirection) {
+        ascending = currentAsc
+    } else {
+        ascending = newSortType ? false : !currentAsc
+    }
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    const list = manager.testSubset
+    const sortedList = type === 'duration' ? durationSort(list, ascending) : genericSort(list, type, ascending)
+    manager.setRender(sortedList)
+}
+
+module.exports = {
+    doInitSort,
+    doSort,
+}
+
+},{"./datamanager.js":1,"./storage.js":8}],8:[function(require,module,exports){
+const possibleFilters = [
+    'passed',
+    'skipped',
+    'failed',
+    'error',
+    'xfailed',
+    'xpassed',
+    'rerun',
+]
+
+const getVisible = () => {
+    const url = new URL(window.location.href)
+    const settings = new URLSearchParams(url.search).get('visible')
+    const lower = (item) => {
+        const lowerItem = item.toLowerCase()
+        if (possibleFilters.includes(lowerItem)) {
+            return lowerItem
+        }
+        return null
+    }
+    return settings === null ?
+        possibleFilters :
+        [...new Set(settings?.split(',').map(lower).filter((item) => item))]
+}
+
+const hideCategory = (categoryToHide) => {
+    const url = new URL(window.location.href)
+    const visibleParams = new URLSearchParams(url.search).get('visible')
+    const currentVisible = visibleParams ? visibleParams.split(',') : [...possibleFilters]
+    const settings = [...new Set(currentVisible)].filter((f) => f !== categoryToHide).join(',')
+
+    url.searchParams.set('visible', settings)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const showCategory = (categoryToShow) => {
+    if (typeof window === 'undefined') {
+        return
+    }
+    const url = new URL(window.location.href)
+    const currentVisible = new URLSearchParams(url.search).get('visible')?.split(',').filter(Boolean) ||
+        [...possibleFilters]
+    const settings = [...new Set([categoryToShow, ...currentVisible])]
+    const noFilter = possibleFilters.length === settings.length || !settings.length
+
+    noFilter ? url.searchParams.delete('visible') : url.searchParams.set('visible', settings.join(','))
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getSort = (initialSort) => {
+    const url = new URL(window.location.href)
+    let sort = new URLSearchParams(url.search).get('sort')
+    if (!sort) {
+        sort = initialSort || 'result'
+    }
+    return sort
+}
+
+const setSort = (type) => {
+    const url = new URL(window.location.href)
+    url.searchParams.set('sort', type)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getCollapsedCategory = (renderCollapsed) => {
+    let categories
+    if (typeof window !== 'undefined') {
+        const url = new URL(window.location.href)
+        const collapsedItems = new URLSearchParams(url.search).get('collapsed')
+        switch (true) {
+        case !renderCollapsed && collapsedItems === null:
+            categories = ['passed']
+            break
+        case collapsedItems?.length === 0 || /^["']{2}$/.test(collapsedItems):
+            categories = []
+            break
+        case /^all$/.test(collapsedItems) || collapsedItems === null && /^all$/.test(renderCollapsed):
+            categories = [...possibleFilters]
+            break
+        default:
+            categories = collapsedItems?.split(',').map((item) => item.toLowerCase()) || renderCollapsed
+            break
+        }
+    } else {
+        categories = []
+    }
+    return categories
+}
+
+const getSortDirection = () => JSON.parse(sessionStorage.getItem('sortAsc')) || false
+const setSortDirection = (ascending) => sessionStorage.setItem('sortAsc', ascending)
+
+const getCollapsedIds = () => JSON.parse(sessionStorage.getItem('collapsedIds')) || []
+const setCollapsedIds = (list) => sessionStorage.setItem('collapsedIds', JSON.stringify(list))
+
+module.exports = {
+    getVisible,
+    hideCategory,
+    showCategory,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    setSort,
+    getSortDirection,
+    setSortDirection,
+    getCollapsedCategory,
+    possibleFilters,
+}
+
+},{}]},{},[4]);
+    </script>
+  </footer>
+</html>
